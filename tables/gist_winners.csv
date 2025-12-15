@@ -1,0 +1,4 @@
+Method,Params,Recall@10,QPS,Latency_s,RAM_MB,Build_s
+IVFFlat,{'nprobe': 4},0.9518,5447.3,0.1836,-,-
+HNSWFlat,{'efSearch': 16},0.9999,8444.6,0.1184,-,-
+IVFSQ,"{'m': None, 'nbits': None, 'nprobe': 4, 'opq': None, 'refine': None, 'qtype': 'SQ8'}",0.9668,10117.7,0.0988,22020.55078125,369.2115902900696

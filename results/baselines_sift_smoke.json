@@ -1,0 +1,112 @@
+{
+  "dataset": "sift-128-euclidean.hdf5",
+  "shapes": {
+    "xb": [
+      200000,
+      128
+    ],
+    "xq": [
+      5000,
+      128
+    ]
+  },
+  "ivfflat_build": {
+    "train_s": 11.034813404083252,
+    "add_s": 1.1416995525360107,
+    "ram_MB": 310.203125
+  },
+  "hnsw_build": {
+    "build_s": 14.566277027130127,
+    "ram_MB": 481.6171875
+  },
+  "ivfflat": [
+    {
+      "method": "IVFFlat",
+      "nprobe": 1,
+      "qps": 113556.60362033582,
+      "latency_s": 0.04403090476989746,
+      "recall@10": 0.912
+    },
+    {
+      "method": "IVFFlat",
+      "nprobe": 2,
+      "qps": 114960.94242502315,
+      "latency_s": 0.043493032455444336,
+      "recall@10": 0.98946
+    },
+    {
+      "method": "IVFFlat",
+      "nprobe": 4,
+      "qps": 73668.80596333336,
+      "latency_s": 0.0678713321685791,
+      "recall@10": 0.99956
+    },
+    {
+      "method": "IVFFlat",
+      "nprobe": 8,
+      "qps": 40594.72674586291,
+      "latency_s": 0.1231687068939209,
+      "recall@10": 1.0
+    },
+    {
+      "method": "IVFFlat",
+      "nprobe": 16,
+      "qps": 21152.799491643385,
+      "latency_s": 0.2363753318786621,
+      "recall@10": 1.0
+    },
+    {
+      "method": "IVFFlat",
+      "nprobe": 32,
+      "qps": 10871.677367347414,
+      "latency_s": 0.45991063117980957,
+      "recall@10": 1.0
+    },
+    {
+      "method": "IVFFlat",
+      "nprobe": 64,
+      "qps": 5624.199306962211,
+      "latency_s": 0.8890154361724854,
+      "recall@10": 1.0
+    }
+  ],
+  "hnswflat": [
+    {
+      "method": "HNSWFlat",
+      "efSearch": 16,
+      "qps": 80342.64785883398,
+      "latency_s": 0.06223344802856445,
+      "recall@10": 1.0
+    },
+    {
+      "method": "HNSWFlat",
+      "efSearch": 32,
+      "qps": 45863.046292732426,
+      "latency_s": 0.10902023315429688,
+      "recall@10": 1.0
+    },
+    {
+      "method": "HNSWFlat",
+      "efSearch": 64,
+      "qps": 29703.734864161648,
+      "latency_s": 0.16832900047302246,
+      "recall@10": 1.0
+    },
+    {
+      "method": "HNSWFlat",
+      "efSearch": 96,
+      "qps": 21648.31115153029,
+      "latency_s": 0.23096489906311035,
+      "recall@10": 1.0
+    },
+    {
+      "method": "HNSWFlat",
+      "efSearch": 128,
+      "qps": 16967.029553015494,
+      "latency_s": 0.2946891784667969,
+      "recall@10": 1.0
+    }
+  ],
+  "k_eval": 10,
+  "target_recall": 0.95
+}
